@@ -1,0 +1,42 @@
+
+.navbar {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-brand {
+  font-size: 23px;
+  font-weight: 800;
+  color: #635bff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav-links a.active {
+  color: #635bff;
+}
+
+@media (max-width: 500px) {
+  .navbar {
+    padding: 0 18px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+}
